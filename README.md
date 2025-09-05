@@ -1,0 +1,1 @@
+# glogowski-rozkladnik
